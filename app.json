@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "StudyApp",
+    "slug": "StudyApp",
+    "version": "1.0.3",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#e4edfa",
+          "image": "./assets/splash-icon.png",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#252527"
+          },
+          "imageWidth": 200
+        }
+      ],
+      [
+        "@react-native-google-signin/google-signin"
+      ],
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-sqlite",
+        {
+          "useLibSQL": true,
+          "nativeBinding": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./src/assets/sounds/kimpossible.wav",
+            "./src/assets/sounds/soundpedo.wav"
+          ]
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permite que StudyApp acceda a tu galeria."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ea53f68c-e9f1-483e-b001-d3d28bf75194"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#e4edfa"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.arced02.StudyApp"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-jsx",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "paths": {
+      "@assets/*": [
+        "./src/assets/*"
+      ],
+      "@config/*": [
+        "./src/config/*"
+      ],
+      "@lib/*": [
+        "./src/lib/*"
+      ],
+      "@const/*": [
+        "./src/lib/constants/*"
+      ],
+      "@components/*": [
+        "./src/components/*"
+      ],
+      "@hooks/*": [
+        "./src/hooks/*"
+      ],
+      "@screens/*": [
+        "./src/screens/*"
+      ],
+      "@helpers/*": [
+        "./src/lib/helpers/*"
+      ],
+      "@types/*": [
+        "./src/lib/types/*"
+      ],
+      "@tab/*": [
+        "./src/tabs/*"
+      ],
+      "@/*": [
+        "./src/*"
+      ],
+    }
+  }
+}
